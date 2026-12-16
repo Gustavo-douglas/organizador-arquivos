@@ -8,7 +8,7 @@ Projeto 1 do meu bootcamp prático de Python: aprender programando algo real, co
 🚧 Em desenvolvimento — evoluindo sessão a sessão:
 - [x] Fundamentos: variáveis, tipos, condicionais e loops
 - [x] Classificação de arquivos por extensão
-- [ ] Listagem de pastas com `pathlib`
+- [x] Listagem de pastas com `pathlib`
 - [ ] Organização em categorias com dicionários
 - [ ] Relatório em CSV
 - [ ] Modo seguro (dry-run) antes de mover arquivos
