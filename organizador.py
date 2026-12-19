@@ -1,14 +1,16 @@
 from pathlib import Path
 
+categorias = {
+    ".jpg":"Imagens",
+    ".png":"Imagens", 
+    ".pdf":"Documentos",
+    ".mp3":"Audios",
+    ".py": "Codigo"
+      }
+
 pasta = Path(".")
 
+
 for arquivo in pasta.iterdir():
-    if arquivo.suffix == ".jpg" or arquivo.suffix == ".png":
-        categoria = "Imagens"
-    elif arquivo.suffix == ".pdf":
-        categoria = "Documentos"
-    elif arquivo.suffix == ".mp3":
-        categoria = "Audios"
-    else:
-        categoria = "Outros"
+    categoria = categorias.get(arquivo.suffix, "Outros")
     print(f"{arquivo.name} -> {categoria}")
