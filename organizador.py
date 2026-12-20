@@ -8,9 +8,14 @@ categorias = {
     ".py": "Codigo"
       }
 
+
+def classificar(arquivo):
+    return categorias.get(arquivo.suffix, "Outros")
+
+
 pasta = Path(".")
 
 
 for arquivo in pasta.iterdir():
-    categoria = categorias.get(arquivo.suffix, "Outros")
+    categoria = classificar(arquivo)
     print(f"{arquivo.name} -> {categoria}")
