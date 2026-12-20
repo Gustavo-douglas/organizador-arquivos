@@ -22,6 +22,10 @@ with open("relatorio.csv", "w") as arquivos_saida:
                    continue
              categoria = classificar(arquivo)
              destino = Path(categoria) / arquivo.name
-             print(f"[SIMULACAO] {arquivo.name} -> {destino}")
+             Path(categoria).mkdir(exist_ok=True)
+             if destino.exists():
+                   print(f"[PULADO] {destino} ja existe")
+                   continue
+             arquivo.rename(destino)
+             print(f"[MOVIDO] {arquivo.name} -> {destino}")
              arquivos_saida.write(f"{arquivo.name},{categoria}\n")
-             print(f"{arquivo.name} -> {categoria}")
