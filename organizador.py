@@ -15,7 +15,9 @@ def classificar(arquivo):
 
 pasta = Path(".")
 
-
-for arquivo in pasta.iterdir():
-    categoria = classificar(arquivo)
-    print(f"{arquivo.name} -> {categoria}")
+with open("relatorio.csv", "w") as arquivos_saida:
+        arquivos_saida.write("arquivo,categoria\n")
+        for arquivo in pasta.iterdir():
+             categoria = classificar(arquivo)
+             arquivos_saida.write(f"{arquivo.name},{categoria}\n")
+             print(f"{arquivo.name} -> {categoria}")
