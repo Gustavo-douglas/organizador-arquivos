@@ -11,7 +11,7 @@ Projeto 1 do meu bootcamp prático de Python: aprender programando algo real, co
 - [x] Listagem de pastas com `pathlib`
 - [x] Organização em categorias com dicionários
 - [x] Relatório em CSV
-- [ ] Modo seguro (dry-run) antes de mover arquivos
+- [x] Modo seguro (dry-run) antes de mover arquivos
 - [ ] Interface com `argparse`
 
 ## Como rodar
